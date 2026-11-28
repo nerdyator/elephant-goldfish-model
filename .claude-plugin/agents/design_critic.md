@@ -3,7 +3,7 @@ name: egm-design
 description: Architecture and design critic.
 license: Apache-2.0
 tools: [Read, Grep, Glob]
-model: inherit
+model: opus
 color: yellow
 omitClaudeMd: true
 ---

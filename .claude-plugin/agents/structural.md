@@ -3,7 +3,7 @@ name: egm-structural
 description: Document structure reviewer.
 license: Apache-2.0
 tools: [Read, Grep, Glob]
-model: inherit
+model: haiku
 color: yellow
 omitClaudeMd: true
 ---

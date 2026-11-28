@@ -3,7 +3,7 @@ name: egm-implementation-readiness
 description: Implementation readiness reviewer.
 license: Apache-2.0
 tools: [Read, Grep, Glob]
-model: inherit
+model: opus
 color: yellow
 omitClaudeMd: true
 ---

@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "egm",
+      "name": "egm-rt",
       "source": "./",
       "description": "Develop ideas with context and review documents with fresh eyes.",
       "author": {

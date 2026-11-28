@@ -3,7 +3,7 @@ name: egm-bootstrap-orchestrator
 description: Orchestrates directory README documentation, partitions subtrees, and coordinates worker subagents.
 license: Apache-2.0
 tools: [Agent, Bash, Read, Grep, Glob, Write, Edit]
-model: inherit
+model: sonnet
 color: blue
 ---
 
