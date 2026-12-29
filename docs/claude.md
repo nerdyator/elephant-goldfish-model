@@ -17,8 +17,10 @@ claude plugin install egm@egm
 
 Enable the installed plugin with `claude plugin enable egm@egm`.
 Start messages with `/egm:egm-brainstorm`, `/egm:egm-draft`, or `/egm:egm-review`.
-Skills retain `disable-model-invocation: true`: their absence from automatic
-skill discovery is expected. The `Skill` tool refuses these skills, so to run
+Skills retain `disable-model-invocation: true`, except `egm-review`, which an
+agent session may start through the `Skill` tool (for example when one session
+hands a review to another). The other skills' absence from automatic skill
+discovery is expected. The `Skill` tool refuses these skills, so to run
 another EGM skill (for example `egm-review-loop` or `egm-resolve` during review
 Stages 7 and 9), read its `SKILL.md` and follow it in the same thread. Do not
 use the `Skill` tool for EGM skills. Keep drafting and orchestration in the

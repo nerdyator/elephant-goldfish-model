@@ -1,7 +1,7 @@
 ---
 name: egm-review
 license: Apache-2.0
-disable-model-invocation: true
+disable-model-invocation: false
 description: >-
   Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM
   process to perform design document reviews. Executes five review phases:
